@@ -46,7 +46,7 @@ components:
           searxng:
             image:
               repository: searxng/searxng
-              tag: 2026.11.23-a7163d091@sha256:c9ea2372a7f1fb3fc01fda5bacfde4adc871621ad96d9cdec903b4cbe542fcf8
+              tag: 2026.12.12-782b59810@sha256:d3bb756143e980a3208f7d13fbde987a71c41efd7c518dde9c6cac0bd41e3108
               pullPolicy: IfNotPresent
 
             ports:
