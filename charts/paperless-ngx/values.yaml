@@ -27,7 +27,7 @@ components:
           paperless-ngx:
             image:
               repository: ghcr.io/paperless-ngx/paperless-ngx
-              tag: 3.6.0@sha256:1b19c2776eac9188d3ce2dde9795ef97260c190ba8ad5abf77a3f8a74e2125d0
+              tag: 3.6.3@sha256:51992fd0d2b070a52c55b389025ee13d80991f05828f3c07b360e15d6a58b517
               pullPolicy: IfNotPresent
 
             ports:
@@ -177,7 +177,7 @@ components:
           redis:
             image:
               repository: docker.io/valkey/valkey
-              tag: 9.2.2-trixie@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91
+              tag: 9.2.2-trixie@sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d
               pullPolicy: IfNotPresent
 
             ports:
@@ -335,7 +335,7 @@ components:
           gotenberg:
             image:
               repository: docker.io/gotenberg/gotenberg
-              tag: 9.13.1@sha256:1db41e6e3eac27763dac818a9fe8c8f7be5bc1d84663326a3aac7e1b5a500d5a
+              tag: 9.16.0@sha256:bb1516dc41ef6cfdea4a38101db56613d21238c6e7bd4cc0066c054a83634c1d
               pullPolicy: IfNotPresent
 
             # The chromium route is only used to convert .eml files; block
