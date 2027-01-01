@@ -4,13 +4,13 @@ global:
 homeAssistant:
   image:
     repository: ghcr.io/home-assistant/home-assistant
-    tag: "2026.12.2@sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d"
+    tag: "2026.12.4@sha256:c3df3045f5b54ba0d889fe0f584284fb0c0feb249e2cfd93c1908e831d6cbfea"
     pullPolicy: IfNotPresent
 
   initContainer:
     image:
       repository: busybox
-      tag: "1.38.0@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4"
+      tag: "1.38.0@sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5"
       pullPolicy: IfNotPresent
 
   service:
@@ -69,7 +69,7 @@ zigbee2mqtt:
   enabled: false
   image:
     repository: koenkk/zigbee2mqtt
-    tag: "2.14.4@sha256:c8148d9f81561af71078b4d74515911748366c32ca6e8a722923b6d2e53ec76a"
+    tag: "2.15.0@sha256:f173c54df9b0570dac089f90b030afef725e635b9d84c3cec7018548e5debe6e"
     pullPolicy: IfNotPresent
   port: 8080
   # Host path to the Zigbee adapter device (e.g. /dev/ttyACM0, /dev/ttyUSB0)
